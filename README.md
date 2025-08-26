@@ -1,6 +1,6 @@
 <!-- Profile README for thovinh -->
 
-<h1 align="center">Hi, I'm Thọ Vĩnh 👋</h1>
+<h1 align="center">Hi, I'm Võ Hồng Thịnh 👋</h1>
 <p align="center">
   <em>Student | Software Engineering <br>
   Year 4 Undergraduate, Information Technology Major</em>
